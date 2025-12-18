@@ -334,7 +334,7 @@ export default function Home() {
               {/* Jug Handle */}
               <div className="absolute top-8 -right-6 w-12 h-20 border-4 border-blue-300 rounded-r-full bg-transparent z-10"></div>
               
-              {/* Goal Line - Highlighted, only show if goal doesn't match a liter marker */}
+              {/* Goal Line - Highlighted, only show if goal doesn't actually match a liter marker */}
               {!Array.from({ length: Math.ceil(goal) }, (_, i) => i + 1).includes(goal) && (
                 <div
                   className="absolute left-0 right-0 border-t-2 border-blue-600 z-10"
