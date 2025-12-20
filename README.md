@@ -10,6 +10,7 @@ A beautiful and intuitive web application to help you track your daily water int
 - **Progress Tracking**: Real-time display of your current intake vs. daily goal
 - **Persistent Storage**: Your progress is automatically saved to localStorage and persists across page refreshes
 - **Beautiful UI**: Modern, responsive design with smooth animations and a gradient background
+- **Weekly Stats Page**: All your water drinking habits in this week are tracked and stored here for you to see
 
 ## 🛠️ Tech Stack
 
