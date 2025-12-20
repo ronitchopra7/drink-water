@@ -87,3 +87,22 @@ body {
   --ty: calc((var(--random-y) - 0.5) * 200px);
 }
 
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0) translateX(0) rotate(0deg);
+    opacity: 0.4;
+  }
+  25% {
+    transform: translateY(-10px) translateX(5px) rotate(5deg);
+    opacity: 0.45;
+  }
+  50% {
+    transform: translateY(-5px) translateX(-5px) rotate(-5deg);
+    opacity: 0.42;
+  }
+  75% {
+    transform: translateY(-15px) translateX(3px) rotate(3deg);
+    opacity: 0.44;
+  }
+}
+

@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   title: "Water Tracker",
   description: "Track your daily water intake",
   icons: {
-    icon: '/icon.ico',
+    icon: '/droplet.ico',
   },
 };
 
